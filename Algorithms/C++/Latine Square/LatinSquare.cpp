@@ -26,7 +26,7 @@ void LatinSquare::calculate(){
 
 void LatinSquare::backTrack(int i, int j){
 	
-	if (i==n && j ==n{
+	if (i==n && j ==n){
 		return;
 	}
 	

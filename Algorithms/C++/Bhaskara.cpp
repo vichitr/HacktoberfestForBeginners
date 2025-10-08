@@ -16,7 +16,7 @@ int main()
     R2 = (-B - delta) / (2 * A);
 
     if (A == 0 || d1 < 0) {
-        cout << "impossible Calculation" << endl;
+        cout << "Impossible Calculation" << endl;
     } else {
         cout << fixed << setprecision(5);
         cout << "R1 = " << R1 << endl;
