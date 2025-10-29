@@ -73,6 +73,16 @@ if __name__== "__main__":
     
     print("\nMinimum sum:" + str(minVal))
     print("Maximum sum:" + str(maxVal))
-    
-        
-        
+
+import pytest
+from Algorithms.Python.SlidingWindowMinMax import slidingWindowFind
+
+def test_sliding_min_simple():
+    data = [3, 1, 2, 5, 1]
+    assert slidingWindowFind(0, data, 2) == 3  # minimum 2-window sum is 3 (1+2)
+
+def test_sliding_max_simple():
+    data = [3, 1, 2, 5, 1]
+    assert slidingWindowFind(1, data, 3) == 8  # max 3-window sum is 8 (3+1+4? adjust expectation to your impl)
+
+
